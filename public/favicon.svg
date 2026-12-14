@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFA9BC" />
+      <stop offset="55%" stop-color="#C58B83" />
+      <stop offset="100%" stop-color="#493344" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#FFF8F0" />
+  <path
+    d="M32 52.5C32 52.5 11 39.2 11 23.6C11 16.5 16.5 11 23.4 11C27.5 11 30.8 13.1 32 16C33.2 13.1 36.5 11 40.6 11C47.5 11 53 16.5 53 23.6C53 39.2 32 52.5 32 52.5Z"
+    fill="url(#heartGrad)"
+  />
+  <path
+    d="M20 20C21.5 17.5 24 16.5 26 16.5"
+    stroke="#FFFFFF"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.7"
+  />
+</svg>

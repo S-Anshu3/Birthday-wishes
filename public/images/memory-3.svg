@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" width="800" height="920">
+  <defs>
+    <linearGradient id="night3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#493344"/>
+      <stop offset="55%" stop-color="#765378"/>
+      <stop offset="100%" stop-color="#DCD2F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="920" fill="url(#night3)"/>
+  <circle cx="600" cy="210" r="68" fill="#FFF8F0" opacity="0.92"/>
+  <circle cx="626" cy="195" r="58" fill="#583e58"/>
+  <g fill="#FFF8F0" opacity="0.9">
+    <circle cx="130" cy="160" r="3"/>
+    <circle cx="240" cy="110" r="4"/>
+    <circle cx="350" cy="200" r="2.5"/>
+    <circle cx="480" cy="120" r="3.5"/>
+    <circle cx="180" cy="310" r="2.5"/>
+    <circle cx="310" cy="340" r="3"/>
+    <circle cx="690" cy="330" r="3"/>
+    <circle cx="520" cy="310" r="2.5"/>
+  </g>
+  <path d="M220 260 L226 276 L242 282 L226 288 L220 304 L214 288 L198 282 L214 276 Z" fill="#F8DDE5"/>
+  <path d="M430 190 L435 202 L447 207 L435 212 L430 224 L425 212 L413 207 L425 202 Z" fill="#FFF8F0"/>
+  <path d="M0 700 Q210 610 430 685 T800 660 L800 920 L0 920 Z" fill="#493344" opacity="0.72"/>
+  <path d="M0 770 Q280 710 560 760 T800 745 L800 920 L0 920 Z" fill="#32212e"/>
+</svg>

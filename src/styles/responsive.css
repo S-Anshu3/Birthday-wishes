@@ -1,0 +1,126 @@
+/* Tablet & Compact Desktop */
+@media (max-width: 1024px) {
+  .polaroid-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .site-nav-links {
+    gap: 2px;
+  }
+
+  .site-nav-link {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
+}
+
+/* Mobile Navigation & Single-Column Adaptation */
+@media (max-width: 860px) {
+  .site-nav-links {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .timeline__line {
+    left: 20px;
+    transform: none;
+  }
+
+  .timeline__item,
+  .timeline__item.is-left,
+  .timeline__item.is-right {
+    width: 100%;
+    left: 0;
+    padding: 10px 0 24px 52px;
+    text-align: left;
+  }
+
+  .timeline__item.is-left .timeline__dot,
+  .timeline__item.is-right .timeline__dot {
+    left: 3px;
+    right: auto;
+  }
+}
+
+/* Mobile Phones (360px - 600px) */
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 62px;
+  }
+
+  .page-section {
+    padding: calc(var(--nav-height) + 52px) 16px 112px;
+  }
+
+  .progress-pill {
+    top: calc(var(--nav-height) + 8px);
+    font-size: 0.7rem;
+    padding: 3px 11px;
+  }
+
+  .polaroid-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .flip-card,
+  .flip-card__inner {
+    min-height: 195px;
+  }
+
+  .gallery-toolbar {
+    padding: 14px;
+  }
+
+  .page-nav-footer {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .page-nav-footer .btn {
+    width: 100%;
+  }
+
+  .music-dock {
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .back-to-top {
+    bottom: 12px;
+    right: 12px;
+    width: 42px;
+    height: 42px;
+  }
+
+  dialog.modal-dialog {
+    max-width: calc(100vw - 14px);
+    max-height: 92dvh;
+    border-radius: 20px;
+  }
+}
+
+/* Very small viewports (360px) */
+@media (max-width: 380px) {
+  .site-brand {
+    font-size: 1.32rem;
+  }
+
+  .page-title {
+    font-size: 1.85rem;
+  }
+
+  .btn {
+    padding: 11px 18px;
+    font-size: 0.88rem;
+  }
+}

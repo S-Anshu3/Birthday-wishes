@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F8DDE5" />
+    <meta
+      name="description"
+      content="A Little World Made for You — A romantic birthday surprise filled with love, memories, and heartfelt wishes."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>A Little World Made for You ❤️</title>
+  </head>
+  <body>
+    <div id="root">
+      <div
+        id="file-protocol-help"
+        style="
+          display: none;
+          min-height: 100vh;
+          padding: 24px;
+          font-family: system-ui, -apple-system, sans-serif;
+          background: linear-gradient(135deg, #F8DDE5, #DCD2F5, #FFF8F0);
+          color: #493344;
+          align-items: center;
+          justify-content: center;
+        "
+      >
+        <div
+          style="
+            max-width: 560px;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #C58B83;
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: 0 18px 40px rgba(73, 51, 68, 0.14);
+          "
+        >
+          <h1 style="margin-top: 0; font-size: 1.5rem">Start the Vite Server to View This App ❤️</h1>
+          <p style="line-height: 1.6">
+            You opened <code>index.html</code> directly from disk (<code>file://</code>). Because
+            this project uses React + Vite, browsers block ES module loading over
+            <code>file://</code>.
+          </p>
+          <p style="margin-bottom: 8px; font-weight: 600">Run this in your VS Code terminal:</p>
+          <pre
+            style="
+              background: #493344;
+              color: #FFF8F0;
+              padding: 14px;
+              border-radius: 12px;
+              overflow-x: auto;
+              font-size: 0.9rem;
+            "
+          >.\node_modules\.bin\vite.ps1</pre>
+          <p style="margin-bottom: 16px">
+            Then click below (or open <strong>http://localhost:5173/birthday-surprise/</strong>):
+          </p>
+          <a
+            href="http://localhost:5173/birthday-surprise/"
+            style="
+              display: inline-block;
+              padding: 12px 22px;
+              border-radius: 999px;
+              background: linear-gradient(135deg, #d77996, #C58B83, #493344);
+              color: #FFFFFF;
+              text-decoration: none;
+              font-weight: 600;
+            "
+          >
+            Open Live Website ❤️
+          </a>
+        </div>
+      </div>
+      <script>
+        if (window.location.protocol === 'file:') {
+          var targetUrl = 'http://localhost:5173/birthday-surprise/';
+          fetch(targetUrl, { mode: 'no-cors' })
+            .then(function () {
+              window.location.replace(targetUrl);
+            })
+            .catch(function () {
+              var el = document.getElementById('file-protocol-help');
+              if (el) el.style.display = 'flex';
+            });
+        }
+      </script>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

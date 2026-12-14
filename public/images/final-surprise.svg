@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="bgFinal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#493344"/>
+      <stop offset="48%" stop-color="#8b4d6d"/>
+      <stop offset="100%" stop-color="#EFA9BC"/>
+    </linearGradient>
+    <radialGradient id="auraFinal" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#FFF8F0" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#F8DDE5" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#493344" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bgFinal)"/>
+  <circle cx="450" cy="420" r="330" fill="url(#auraFinal)"/>
+  <circle cx="450" cy="420" r="185" fill="#FFF8F0" opacity="0.16" stroke="#F8DDE5" stroke-width="2"/>
+  <path d="M450 560 C450 560 285 450 285 338 C285 266 341 215 405 215 C434 215 450 232 450 250 C450 232 466 215 495 215 C559 215 615 266 615 338 C615 450 450 560 450 560 Z" fill="#F8DDE5" opacity="0.94"/>
+  <path d="M450 525 C450 525 322 436 322 345 C322 289 366 248 416 248 C438 248 450 261 450 276 C450 261 462 248 484 248 C534 248 578 289 578 345 C578 436 450 525 450 525 Z" fill="#EFA9BC"/>
+  <path d="M356 298 C370 274 394 264 414 264" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.72"/>
+  <g fill="#FFF8F0" opacity="0.88">
+    <circle cx="170" cy="210" r="4"/>
+    <circle cx="725" cy="185" r="5"/>
+    <circle cx="755" cy="540" r="3.5"/>
+    <circle cx="150" cy="620" r="4"/>
+    <circle cx="450" cy="120" r="3.5"/>
+  </g>
+</svg>

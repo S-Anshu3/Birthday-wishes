@@ -1,0 +1,168 @@
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) translateX(6px) rotate(4deg);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  85% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(60px, 108vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes heartRise {
+  0% {
+    transform: translate3d(0, 104vh, 0) scale(0.75);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-26px, -12vh, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes pulseAura {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 28px rgba(239, 169, 188, 0.52);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 54px rgba(239, 169, 188, 0.82);
+  }
+}
+
+@keyframes candleFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) skewX(0deg);
+    opacity: 0.96;
+  }
+  33% {
+    transform: scaleY(1.09) skewX(3deg);
+    opacity: 1;
+  }
+  66% {
+    transform: scaleY(0.94) skewX(-3deg);
+    opacity: 0.88;
+  }
+}
+
+@keyframes smokeWisp {
+  0% {
+    transform: translateY(0) scale(0.7);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-34px) scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes twinkleStar {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.2);
+  }
+}
+
+.ambient-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.ambient-heart {
+  position: absolute;
+  bottom: -40px;
+  color: rgba(239, 169, 188, 0.62);
+  animation: heartRise linear infinite;
+  will-change: transform, opacity;
+}
+
+.ambient-petal {
+  position: absolute;
+  top: -40px;
+  width: 14px;
+  height: 18px;
+  border-radius: 75% 25% 70% 30% / 60% 35% 65% 40%;
+  background: linear-gradient(135deg, #f8dde5, #efa9bc);
+  box-shadow: 0 2px 6px rgba(197, 139, 131, 0.25);
+  animation: petalFall linear infinite;
+  will-change: transform, opacity;
+}
+
+.ambient-star {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff8f0;
+  box-shadow: 0 0 10px rgba(255, 248, 240, 0.9);
+  animation: twinkleStar ease-in-out infinite;
+}
+
+.glow-heart-orb {
+  animation: pulseAura 3s ease-in-out infinite;
+}
+
+.candle-flame {
+  transform-origin: bottom center;
+  animation: candleFlicker 0.85s ease-in-out infinite;
+}
+
+.candle-smoke {
+  animation: smokeWisp 1.4s ease-out forwards;
+}
+
+.balloon-float {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ambient-heart,
+  .ambient-petal,
+  .ambient-star,
+  .glow-heart-orb,
+  .candle-flame,
+  .balloon-float {
+    animation: none !important;
+  }
+
+  .flip-card__inner {
+    transition: none;
+  }
+}
